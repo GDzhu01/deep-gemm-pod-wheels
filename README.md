@@ -12,5 +12,5 @@ Prebuilt wheel archive for `deep_gemm_pod`.
 ## Install
 
 ```bash
-pip install https://github.com/GDzhu01/deep-gemm-pod-wheels/releases/download/v0.1.6/deep_gemm_pod-0.1.6%2Bgd488218.cann9.3.0.20261203200000-cp312-cp312-linux_aarch64.whl
+pip install https://github.com/GDzhu01/deep-gemm-pod-wheels/raw/main/deep_gemm_pod-0.1.6%2Bgd488218.cann9.3.0.20261203200000-cp312-cp312-linux_aarch64.whl
 ```
